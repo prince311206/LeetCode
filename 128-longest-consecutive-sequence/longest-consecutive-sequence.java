@@ -1,6 +1,6 @@
 class Solution {
     public int longestConsecutive(int[] nums) {
-        if (nums == null || nums.length == 0) return 0;
+        if (nums.length == 0) return 0;
 
         Set<Integer> set = new HashSet<>(nums.length);
         for (int num : nums) {
